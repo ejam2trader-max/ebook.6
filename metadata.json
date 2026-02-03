@@ -1,0 +1,5 @@
+
+{
+  "name": "StoryWeaver: AI Children's Book Creator",
+  "description": "An interactive web application to create, illustrate, and export children's stories. Uses Gemini to structure text, define characters for consistency, and generate beautiful illustrations in a classic book style."
+}
